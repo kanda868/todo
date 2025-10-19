@@ -1,5 +1,8 @@
 'use client'; // React Hook(useState, useEffect)을 사용하기 위해 클라이언트 컴포넌트로 지정합니다.
 
+/* 2025년 10월 19일 */
+
+
 import { useEffect, useState } from 'react';
 import { supabase } from '@/lib/supabase/client'; // Supabase 클라이언트 인스턴스를 가져옵니다.
 import { Todo } from '@/types'; // Todo 데이터 타입을 가져옵니다.
