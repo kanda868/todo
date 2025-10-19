@@ -4,7 +4,7 @@
 
 
 import { useEffect, useState } from 'react';
-import { supabase } from '@/lib/supabase/client'; // Supabase 클라이언트 인스턴스를 가져옵니다.
+import { supabase } from '@/utils/supabase/client'; // Supabase 클라이언트 인스턴스를 가져옵니다.
 import { Todo } from '@/types'; // Todo 데이터 타입을 가져옵니다.
 
 export default function HomePage() {
